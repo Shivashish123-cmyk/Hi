@@ -1,7 +1,14 @@
-document.body.addEventListener("click",()=>
+document.body.addEventListener("click",(event)=>
 {
-   const circle= document.createElement('div');
+   
+    const x=event.clientX;
+    const y=event.clientY;
+    const circle= document.createElement('div');
     circle.className='circle';
+    circle.textContent='hi';
+    
+    document.body.appendChild(circle);
+
     
 
 }
